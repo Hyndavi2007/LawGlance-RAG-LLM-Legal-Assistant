@@ -158,9 +158,9 @@ The app will open at `http://localhost:8501`
 
 ## 👩‍💻 Developer
 
-**J Keerthana**
-📧 jkeerthana925@gmail.com
-🔗 [GitHub Profile](https://github.com/keerthana12hv)
+**NUSSAM HYNDAVI**
+📧 nussamhyndavi2007@gmail.com
+🔗 [GitHub Profile](https://github.com/Hyndavi2007)
 
 ---
 
